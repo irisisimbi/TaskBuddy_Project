@@ -2,15 +2,18 @@
 # TaskBuddy Clean Running Project
 
 ## Backend
+
 cd backend
 npm install
 npm start
 
 ## Frontend
+
 cd frontend
 npm install
 npm run dev
 
 Login credentials:
+
 admin / admin123
 user / user123
